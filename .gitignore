@@ -1,0 +1,10 @@
+node_modules/
+dist/
+bin/
+obj/
+App_Data/
+wwwroot/uploads/
+.vite/
+*.user
+*.suo
+.env.local
